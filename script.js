@@ -57,13 +57,13 @@ const messages = [
     "Are you sure?",
     "Really sure??",
     "Are you positive?",
-    "Pookie please...",
-    "Just think about it!",
+    "Babybao...",
+    "You donch love me? :(",
     "If you say no, I will be really sad...",
-    "I will be very sad...",
-    "I will be very very very sad...",
+    "Birth month princess is so sad...",
+    "Very very sad...",
     "Ok fine, I will stop asking...",
-    "Just kidding, say yes please! ❤️"
+    "SAY YES BABYBAO!!!!!!!!! ❤️"
 ];
 
 let messageIndex = 0;
